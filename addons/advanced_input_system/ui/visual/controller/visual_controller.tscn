@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://bmu8av3ck1k0k"]
+
+[ext_resource type="Script" uid="uid://bbsfmvi4bhfny" path="res://addons/advanced_input_system/ui/visual/keyboard_and_mouse/visual_keyboard_and_mouse_control.gd" id="1_mn707"]
+[ext_resource type="Script" uid="uid://b8nffwhy5wef0" path="res://addons/advanced_input_system/ui/visual/controller/virtual_controller.gd" id="2_w0yhp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w0yhp"]
+bg_color = Color(0.75109196, 0.566898, 0.16521797, 1)
+
+[node name="Controller" type="Control" unique_id=751766513]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Node" type="Node" parent="." unique_id=608145556 node_paths=PackedStringArray("highlight_containers", "block_mouse")]
+script = ExtResource("1_mn707")
+highlight_containers = {
+0: NodePath("../VBoxContainer/ControllerLayout/VBoxContainerRight"),
+1: null,
+2: null,
+3: null,
+4: null,
+5: null,
+6: null,
+7: null,
+8: null,
+9: null
+}
+block_mouse = NodePath("../VBoxContainer/ControllerLayout/Controller")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1720804751]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Control" type="Control" parent="VBoxContainer" unique_id=1870643235]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainerTop" type="HBoxContainer" parent="VBoxContainer" unique_id=1160000383]
+layout_mode = 2
+alignment = 1
+
+[node name="Control2" type="Control" parent="VBoxContainer" unique_id=1355823978]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ControllerLayout" type="HBoxContainer" parent="VBoxContainer" unique_id=761327834]
+layout_mode = 2
+alignment = 1
+
+[node name="Control" type="Control" parent="VBoxContainer/ControllerLayout" unique_id=2103227242]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBoxContainerLeft" type="VBoxContainer" parent="VBoxContainer/ControllerLayout" unique_id=351495882]
+layout_mode = 2
+alignment = 1
+
+[node name="Control2" type="Control" parent="VBoxContainer/ControllerLayout" unique_id=1561697541]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Controller" type="Panel" parent="VBoxContainer/ControllerLayout" unique_id=1690861566]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_w0yhp")
+script = ExtResource("2_w0yhp")
+controller_type = 9
+build_on_ready = true
+
+[node name="Control3" type="Control" parent="VBoxContainer/ControllerLayout" unique_id=714414629]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBoxContainerRight" type="VBoxContainer" parent="VBoxContainer/ControllerLayout" unique_id=92607143]
+layout_mode = 2
+alignment = 1
+
+[node name="Control4" type="Control" parent="VBoxContainer/ControllerLayout" unique_id=577546829]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Control3" type="Control" parent="VBoxContainer" unique_id=285159949]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainerBottom" type="HBoxContainer" parent="VBoxContainer" unique_id=1842912277]
+layout_mode = 2
+alignment = 1
+
+[node name="Control4" type="Control" parent="VBoxContainer" unique_id=522615082]
+layout_mode = 2
+size_flags_vertical = 3

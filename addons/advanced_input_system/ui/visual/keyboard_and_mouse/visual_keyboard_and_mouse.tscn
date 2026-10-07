@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://x85ncfd44a5v"]
+
+[ext_resource type="Script" uid="uid://bbsfmvi4bhfny" path="res://addons/advanced_input_system/ui/visual/keyboard_and_mouse/visual_keyboard_and_mouse_control.gd" id="1_u4e07"]
+[ext_resource type="Script" uid="uid://csa3s70n580q4" path="res://addons/advanced_input_system/ui/visual/keyboard_and_mouse/visual_keyboard_makro.gd" id="2_uyopy"]
+[ext_resource type="Script" uid="uid://7r7ibxgq4nux" path="res://addons/advanced_input_system/ui/visual/keyboard_and_mouse/visual_keyboard_main.gd" id="3_o236c"]
+[ext_resource type="Script" uid="uid://vmtwws8be074" path="res://addons/advanced_input_system/ui/visual/keyboard_and_mouse/visual_keyboard_nav.gd" id="4_8u84a"]
+[ext_resource type="Script" uid="uid://bvd2y2r1hlyfd" path="res://addons/advanced_input_system/ui/visual/keyboard_and_mouse/visual_keyboard_numpad.gd" id="5_1qag3"]
+[ext_resource type="Script" uid="uid://dg0o0an0ub8wd" path="res://addons/advanced_input_system/ui/visual/keyboard_and_mouse/visual_mouse_base.gd" id="6_qmuxu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sf2ti"]
+bg_color = Color(0.60760075, 0.5182598, 0.948358, 1)
+
+[node name="VisualKeyboard" type="Control" unique_id=1248992757]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+
+[node name="KeyboardAndMouseControl" type="Node" parent="." unique_id=966018054 node_paths=PackedStringArray("highlight_containers", "block_makro", "block_main", "block_nav", "block_numpad", "block_mouse")]
+script = ExtResource("1_u4e07")
+mouse_type = 3
+highlight_containers = {
+0: NodePath("../VBoxContainer/HBoxContainerTop"),
+1: null,
+2: null,
+3: null,
+4: null,
+5: null,
+6: null,
+7: null,
+8: null,
+9: null
+}
+block_makro = NodePath("../VBoxContainer/KeyboardLayout/Makro")
+block_main = NodePath("../VBoxContainer/KeyboardLayout/Main")
+block_nav = NodePath("../VBoxContainer/KeyboardLayout/Nav")
+block_numpad = NodePath("../VBoxContainer/KeyboardLayout/Numpad")
+block_mouse = NodePath("../VBoxContainer/KeyboardLayout/Mouse")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1258075129]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Control" type="Control" parent="VBoxContainer" unique_id=1602611480]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainerTop" type="HBoxContainer" parent="VBoxContainer" unique_id=1480469290]
+layout_mode = 2
+alignment = 1
+
+[node name="Control2" type="Control" parent="VBoxContainer" unique_id=201250561]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="KeyboardLayout" type="HBoxContainer" parent="VBoxContainer" unique_id=99754846]
+layout_mode = 2
+alignment = 1
+
+[node name="Control" type="Control" parent="VBoxContainer/KeyboardLayout" unique_id=35597607]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBoxContainerLeft" type="VBoxContainer" parent="VBoxContainer/KeyboardLayout" unique_id=356018394]
+layout_mode = 2
+alignment = 1
+
+[node name="Control2" type="Control" parent="VBoxContainer/KeyboardLayout" unique_id=2067314360]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Makro" type="Panel" parent="VBoxContainer/KeyboardLayout" unique_id=609441263]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_sf2ti")
+script = ExtResource("2_uyopy")
+
+[node name="Main" type="Panel" parent="VBoxContainer/KeyboardLayout" unique_id=99466644]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_sf2ti")
+script = ExtResource("3_o236c")
+
+[node name="Nav" type="Panel" parent="VBoxContainer/KeyboardLayout" unique_id=2102836772]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_sf2ti")
+script = ExtResource("4_8u84a")
+
+[node name="Numpad" type="Panel" parent="VBoxContainer/KeyboardLayout" unique_id=1715760298]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_sf2ti")
+script = ExtResource("5_1qag3")
+
+[node name="Mouse" type="Panel" parent="VBoxContainer/KeyboardLayout" unique_id=2026896854]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_sf2ti")
+script = ExtResource("6_qmuxu")
+margin_top = 8
+margin_bottom = 8
+margin_left = 8
+margin_right = 8
+
+[node name="Control3" type="Control" parent="VBoxContainer/KeyboardLayout" unique_id=462549088]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBoxContainerRight" type="VBoxContainer" parent="VBoxContainer/KeyboardLayout" unique_id=616887705]
+layout_mode = 2
+alignment = 1
+
+[node name="Control4" type="Control" parent="VBoxContainer/KeyboardLayout" unique_id=1179936840]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Control3" type="Control" parent="VBoxContainer" unique_id=149056275]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainerBottom" type="HBoxContainer" parent="VBoxContainer" unique_id=1815212666]
+layout_mode = 2
+alignment = 1
+
+[node name="Control4" type="Control" parent="VBoxContainer" unique_id=737234848]
+layout_mode = 2
+size_flags_vertical = 3

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://3mal3cryyqd6"]
+
+[ext_resource type="Script" uid="uid://bwd55w68f8o3r" path="res://addons/advanced_input_system/ui/prompts/multi_input_combo_prompt.gd" id="1_4gxfy"]
+[ext_resource type="PackedScene" uid="uid://drx7biuwranwt" path="res://addons/advanced_input_system/ui/components/prompt_main_button.tscn" id="2_8vvro"]
+
+[node name="Action_H_Box" type="VBoxContainer" unique_id=1608984916 node_paths=PackedStringArray("main_button", "keys_hbox")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+script = ExtResource("1_4gxfy")
+main_button = NodePath("PromptMainButton")
+keys_hbox = NodePath("HBoxContainer")
+
+[node name="PromptMainButton" parent="." unique_id=778998837 instance=ExtResource("2_8vvro")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1539837961]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1

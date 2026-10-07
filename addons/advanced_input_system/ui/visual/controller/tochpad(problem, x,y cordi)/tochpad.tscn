@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bcerexr4pqy0r"]
+
+[ext_resource type="Script" uid="uid://car6gip1hv8lg" path="res://addons/advanced_input_system/ui/visual/controller/tochpad(problem, x,y cordi)/tochpad.gd" id="1_md7ad"]
+[ext_resource type="Texture2D" uid="uid://bj5l83c228su1" path="res://icon.svg" id="2_pgf4y"]
+
+[sub_resource type="Gradient" id="Gradient_opjes"]
+offsets = PackedFloat32Array(0.5, 0.5, 2)
+colors = PackedColorArray(0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_fja1u"]
+gradient = SubResource("Gradient_opjes")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[node name="Tochpad" type="Control" unique_id=548921918 node_paths=PackedStringArray("indicator_texture_rect")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_md7ad")
+indicator_texture_rect = NodePath("AspectRatioContainer/TextureRect/Tochpad")
+texture_touched = ExtResource("2_pgf4y")
+texture_pressed = ExtResource("2_pgf4y")
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="." unique_id=1238123275]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="AspectRatioContainer" unique_id=1856386015]
+layout_mode = 2
+texture = SubResource("GradientTexture2D_fja1u")
+
+[node name="Tochpad" type="TextureRect" parent="AspectRatioContainer/TextureRect" unique_id=1581667755]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+texture = ExtResource("2_pgf4y")
+expand_mode = 1
+stretch_mode = 3

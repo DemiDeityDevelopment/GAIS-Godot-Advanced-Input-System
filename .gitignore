@@ -1,0 +1,34 @@
+# Godot 4+ specific ignores
+.godot/
+export_credentials.cfg
+
+# Godot C# / .NET
+bin/
+obj/
+mono_crash.*.json
+mono_crash.*.blob
+
+# Exports and Builds
+/export/
+/exports/
+/build/
+/.build/
+/android/build/
+
+# Temporäre Dateien und Caches
+*.tmp
+~*
+/data_*/
+
+# IDEs und Editoren
+/.vs/
+/.vscode/
+.idea/
+
+# OS generierte Dateien
+.DS_Store
+Thumbs.db
+
+# Custom / Michis specific folders
+NOT_IN_REPO/
+addons/script-ide/
