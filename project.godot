@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 DeviceManager="*uid://bs06raedyckwu"
 ComboManager="*uid://2k4sl6d84a2w"
 InputLoader="*uid://dalitk0fmlmh8"
+_mcp_game_helper="*res://addons/godot_ai/runtime/game_helper.gd"
 
 [display]
 
@@ -30,7 +31,7 @@ window/size/window_height_override=1080
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/advanced_input_system/plugin.cfg", "res://addons/script-ide/plugin.cfg")
+enabled=PackedStringArray("res://addons/advanced_input_system/plugin.cfg", "res://addons/godot_ai/plugin.cfg", "res://addons/script-ide/plugin.cfg")
 
 [input]
 

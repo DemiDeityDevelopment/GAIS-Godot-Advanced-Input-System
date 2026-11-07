@@ -31,4 +31,9 @@ Thumbs.db
 
 # Custom / Michis specific folders
 NOT_IN_REPO/
-addons/script-ide/
+
+# --- Addons: nur das eigene Plugin kommt ins Repo ---
+# Alle anderen Addons (godot_ai, script-ide, ...) sind nur Entwicklungs-Hilfen
+# und werden lokal installiert, aber nicht hochgeladen.
+/addons/*
+!/addons/advanced_input_system/
