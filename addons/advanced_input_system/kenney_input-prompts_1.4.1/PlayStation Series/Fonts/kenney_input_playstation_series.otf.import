@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://dpancnc718ufj"
+uid="uid://scuigcyh8cb1"
 path="res://.godot/imported/kenney_input_playstation_series.otf-2ab49a4e9206b0b7728c2e0ea6fe9d0e.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

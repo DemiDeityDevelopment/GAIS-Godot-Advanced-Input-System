@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bn36a2uaek78m"]
+
+[ext_resource type="Script" uid="uid://f3af0epllkha" path="res://addons/gais_godot_advanced_input_system/ui/components/action_group_pin.gd" id="2_vn21s"]
+
+[node name="GaisActionGroupPin" type="Label" unique_id=13726056]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+script = ExtResource("2_vn21s")

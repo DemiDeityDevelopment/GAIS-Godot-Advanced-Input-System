@@ -1,0 +1,69 @@
+[gd_resource type="Resource" script_class="GaisControllerIconTheme" format=3 uid="uid://d388f0cb3qbq1"]
+
+[ext_resource type="Script" uid="uid://dh5h6cx0x5gne" path="res://addons/gais_godot_advanced_input_system/data/controller_icon_theme.gd" id="1_bw0j8"]
+
+[resource]
+script = ExtResource("1_bw0j8")
+button_prefix = "steam_"
+buttons = Dictionary[int, String]({
+0: "button_a",
+1: "button_b",
+2: "button_x",
+3: "button_y",
+4: "button_back_icon",
+5: "",
+6: "button_start_icon",
+7: "stick_l_press",
+8: "pad_center",
+9: "lb",
+10: "rb",
+11: "dpad_up",
+12: "dpad_down",
+13: "dpad_left",
+14: "dpad_right",
+16: "button_rp",
+17: "button_lp"
+})
+button_styles = Dictionary[int, Array]({
+0: Array[int]([0, 1]),
+1: Array[int]([0, 1]),
+2: Array[int]([0, 1]),
+3: Array[int]([0, 1]),
+4: Array[int]([0, 1]),
+5: Array[int]([]),
+6: Array[int]([0, 1]),
+7: Array[int]([0, -1]),
+8: Array[int]([0, -1]),
+9: Array[int]([0, 1]),
+10: Array[int]([0, 1]),
+11: Array[int]([0, 1]),
+12: Array[int]([0, 1]),
+13: Array[int]([0, 1]),
+14: Array[int]([0, 1]),
+16: Array[int]([0, 1]),
+17: Array[int]([0, 1])
+})
+axis_prefix = "steam_"
+axes = Dictionary[int, PackedStringArray]({
+0: PackedStringArray("stick_left", "stick_right"),
+1: PackedStringArray("stick_up", "stick_down"),
+2: PackedStringArray("pad_left", "pad_right"),
+3: PackedStringArray("pad_up", "pad_down")
+})
+axis_styles = Dictionary[int, Array]({
+0: Array[int]([0, 0, -1, -1]),
+1: Array[int]([0, 0, -1, -1]),
+2: Array[int]([0, 0, -1, -1]),
+3: Array[int]([0, 0, -1, -1])
+})
+trigger_prefix = "steam_"
+triggers = Dictionary[int, String]({
+4: "lt",
+5: "rt"
+})
+trigger_styles = Dictionary[int, Array]({
+4: Array[int]([0, 1]),
+5: Array[int]([0, 1])
+})
+folder_path = "res://addons/gais_godot_advanced_input_system/kenney_input-prompts_1.5/Steam Controller/Vector"
+metadata/_custom_type_script = "uid://dh5h6cx0x5gne"

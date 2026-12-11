@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://4hvwigpngdps"]
+
+[ext_resource type="Script" uid="uid://brx6wqop4ee5y" path="res://addons/gais_godot_advanced_input_system/ui/prompts/combo_edit_prompt.gd" id="1_8j5s7"]
+[ext_resource type="PackedScene" uid="uid://drx7biuwranwt" path="res://addons/gais_godot_advanced_input_system/ui/components/prompt_main_button.tscn" id="2_jeh4v"]
+[ext_resource type="Script" uid="uid://dfut6rodvm2at" path="res://addons/gais_godot_advanced_input_system/ui/hud/combo_hud.gd" id="3_r0k01"]
+
+[node name="GaisComboEditPrompt" type="VBoxContainer" unique_id=744524944 node_paths=PackedStringArray("main_button", "steps_hbox", "combo_hud")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.0
+offset_top = -6.0
+offset_right = 4.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+script = ExtResource("1_8j5s7")
+main_button = NodePath("GaisPromptMainButton")
+steps_hbox = NodePath("HBoxContainer")
+combo_hud = NodePath("GaisComboHUD")
+combo_action_name = &"combo_attack"
+
+[node name="GaisPromptMainButton" parent="." unique_id=778998837 instance=ExtResource("2_jeh4v")]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=790804184]
+layout_mode = 2
+
+[node name="GaisComboHUD" type="Node" parent="." unique_id=28995561 node_paths=PackedStringArray("step_slider", "time_slider")]
+script = ExtResource("3_r0k01")
+step_slider = NodePath("../Step")
+time_slider = NodePath("../Time")
+metadata/_custom_type_script = "uid://dfut6rodvm2at"
+
+[node name="Time" type="ProgressBar" parent="." unique_id=50843179]
+layout_mode = 2
+
+[node name="Step" type="ProgressBar" parent="." unique_id=59997658]
+layout_mode = 2
+max_value = 3.0

@@ -1,0 +1,75 @@
+[gd_resource type="Resource" script_class="GaisControllerIconTheme" format=3 uid="uid://c0f5n6if7u6e7"]
+
+[ext_resource type="Script" uid="uid://dh5h6cx0x5gne" path="res://addons/gais_godot_advanced_input_system/data/controller_icon_theme.gd" id="1_7r5i8"]
+
+[resource]
+script = ExtResource("1_7r5i8")
+button_prefix = ""
+buttons = Dictionary[int, String]({
+0: "steam_button_a",
+1: "steam_button_b",
+2: "steam_button_x",
+3: "steam_button_y",
+4: "controller_button_view",
+5: "",
+6: "controller_button_options",
+7: "steam_stick_l_press",
+8: "",
+9: "controller_button_l1",
+10: "controller_button_r1",
+11: "steam_dpad_up",
+12: "steam_dpad_down",
+13: "steam_dpad_left",
+14: "steam_dpad_right",
+15: "controller_button_quickaccess",
+16: "controller_button_r4",
+17: "controller_button_l4",
+18: "controller_button_r5",
+19: "controller_button_l5"
+})
+button_styles = Dictionary[int, Array]({
+0: Array[int]([0, 1]),
+1: Array[int]([0, 1]),
+2: Array[int]([0, 1]),
+3: Array[int]([0, 1]),
+4: Array[int]([0, 1]),
+5: Array[int]([]),
+6: Array[int]([0, 1]),
+7: Array[int]([0, -1]),
+8: Array[int]([]),
+9: Array[int]([0, 1]),
+10: Array[int]([0, 1]),
+11: Array[int]([0, 1]),
+12: Array[int]([0, 1]),
+13: Array[int]([0, 1]),
+14: Array[int]([0, 1]),
+15: Array[int]([0, 1]),
+16: Array[int]([0, 1]),
+17: Array[int]([0, 1]),
+18: Array[int]([0, 1]),
+19: Array[int]([0, 1])
+})
+axis_prefix = ""
+axes = Dictionary[int, PackedStringArray]({
+0: PackedStringArray("steam_stick_left", "steam_stick_right"),
+1: PackedStringArray("steam_stick_up", "steam_stick_down"),
+2: PackedStringArray("steam_stick_left", "steam_stick_right"),
+3: PackedStringArray("steam_stick_up", "steam_stick_down")
+})
+axis_styles = Dictionary[int, Array]({
+0: Array[int]([0, 0, -1, -1]),
+1: Array[int]([0, 0, -1, -1]),
+2: Array[int]([0, 0, -1, -1]),
+3: Array[int]([0, 0, -1, -1])
+})
+trigger_prefix = ""
+triggers = Dictionary[int, String]({
+4: "controller_button_l2",
+5: "controller_button_r2"
+})
+trigger_styles = Dictionary[int, Array]({
+4: Array[int]([0, 1]),
+5: Array[int]([0, 1])
+})
+folder_path = "res://addons/gais_godot_advanced_input_system/kenney_input-prompts_1.5/Steam Controller/Vector"
+metadata/_custom_type_script = "uid://dh5h6cx0x5gne"

@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://771ndd6jgekb"
+uid="uid://c841fm5w0rmfk"
 path="res://.godot/imported/kenney_input_playdate.otf-1b53bd39fc055adeba98d4bdcde43905.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

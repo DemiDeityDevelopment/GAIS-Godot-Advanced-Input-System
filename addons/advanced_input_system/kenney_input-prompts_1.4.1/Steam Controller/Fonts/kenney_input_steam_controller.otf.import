@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://bk5l4bypihahv"
+uid="uid://bfjdksquwyeak"
 path="res://.godot/imported/kenney_input_steam_controller.otf-5e024823deb400418656ce29a5e065f0.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bolv46kfkqs6"]
+
+[ext_resource type="Script" uid="uid://bfica67el5wo6" path="res://addons/gais_godot_advanced_input_system/ui/components/prompt_key_button.gd" id="1_5w2td"]
+
+[node name="GaisPromptKeyButton" type="Button" unique_id=1607560751]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+icon_alignment = 1
+script = ExtResource("1_5w2td")

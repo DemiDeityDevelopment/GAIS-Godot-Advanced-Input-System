@@ -36,4 +36,4 @@ NOT_IN_REPO/
 # Alle anderen Addons (godot_ai, script-ide, ...) sind nur Entwicklungs-Hilfen
 # und werden lokal installiert, aber nicht hochgeladen.
 /addons/*
-!/addons/advanced_input_system/
+!/addons/gais_godot_advanced_input_system/

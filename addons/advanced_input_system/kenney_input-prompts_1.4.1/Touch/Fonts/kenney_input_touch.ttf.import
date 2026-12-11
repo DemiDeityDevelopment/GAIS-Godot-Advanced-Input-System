@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://dfkt7hsoil0b"
+uid="uid://bwbjeffvodx4p"
 path="res://.godot/imported/kenney_input_touch.ttf-2bb161839ef2506d617b5b288edcb146.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="GaisDeviceThemeMapping" format=3 uid="uid://bkumblwlo6utq"]
+
+[ext_resource type="Script" uid="uid://b6xy31aitigkj" path="res://addons/gais_godot_advanced_input_system/data/device_theme_mapping.gd" id="1_02h5r"]
+[ext_resource type="Script" uid="uid://dvltr30dun5ug" path="res://addons/gais_godot_advanced_input_system/data/input_icon_theme.gd" id="2_63il1"]
+[ext_resource type="Resource" uid="uid://bl6blebx0oxny" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_keyboard.tres" id="3_85rgf"]
+[ext_resource type="Resource" uid="uid://bf2j634s13sgj" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_generic.tres" id="4_fkbuj"]
+[ext_resource type="Resource" uid="uid://de4l1peaqijro" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_nintendo_gamecube.tres" id="5_llovp"]
+[ext_resource type="Resource" uid="uid://bro6dgtboew6d" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_nintendo_wiiu.tres" id="6_85rgf"]
+[ext_resource type="Resource" uid="uid://djpypjq4iro2j" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_nintendo_switch.tres" id="7_fkbuj"]
+[ext_resource type="Resource" uid="uid://pmcwuayytc5a" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_nintendo_switch_2.tres" id="7_kwly0"]
+[ext_resource type="Resource" uid="uid://dckvixbv8rwtw" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_playstation5.tres" id="9_85rgf"]
+[ext_resource type="Resource" uid="uid://b8yt1rmj7ouwq" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_xbox.tres" id="10_fkbuj"]
+[ext_resource type="Resource" uid="uid://d388f0cb3qbq1" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_steam_controller.tres" id="11_fkbuj"]
+[ext_resource type="Resource" uid="uid://c0f5n6if7u6e7" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_steam_controller_2.tres" id="11_llovp"]
+[ext_resource type="Resource" uid="uid://dm33j8p3bp68t" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_steam_deck.tres" id="12_w68sh"]
+[ext_resource type="Resource" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_meta_quest.tres" id="13_quest"]
+[ext_resource type="Resource" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_valve_index.tres" id="14_index"]
+[ext_resource type="Resource" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_steam_frame.tres" id="15_frame"]
+
+[resource]
+script = ExtResource("1_02h5r")
+controller_fallback_device = 7
+themes = Dictionary[int, ExtResource("2_63il1")]({
+0: ExtResource("3_85rgf"),
+1: ExtResource("4_fkbuj"),
+2: ExtResource("5_llovp"),
+3: ExtResource("6_85rgf"),
+4: ExtResource("7_fkbuj"),
+5: ExtResource("7_kwly0"),
+6: ExtResource("9_85rgf"),
+7: ExtResource("10_fkbuj"),
+8: ExtResource("11_fkbuj"),
+9: ExtResource("11_llovp"),
+10: ExtResource("12_w68sh"),
+11: ExtResource("13_quest"),
+12: ExtResource("14_index"),
+13: ExtResource("15_frame")
+})
+metadata/_custom_type_script = "uid://b6xy31aitigkj"

@@ -1,0 +1,100 @@
+keys,en,de
+"Press a key...
+Cancel: hold ui_cancel.
+Delete: hold ui_delete.
+(Instant from the other device type.)","Press a key...
+Cancel: hold ui_cancel.
+Delete: hold ui_delete.
+(Instant from the other device type.)","Taste drücken...
+Abbrechen: ui_cancel halten.
+Löschen: ui_delete halten.
+(Mit dem anderen Gerätetyp sofort.)"
+Hold: cancel,Hold: cancel,Halten: abbrechen
+Hold: delete,Hold: delete,Halten: löschen
+Hold: cancel %.1fs,Hold: cancel %.1fs,Halten: abbrechen %.1fs
+Hold: delete %.1fs,Hold: delete %.1fs,Halten: löschen %.1fs
+No event assigned,No event assigned,Keine Eingabe belegt
+Unknown,Unknown,Unbekannt
+%s is used %d times in the game.,%s is used %d times in the game.,%s wird im Spiel %d-mal verwendet.
+--- Empty ---,--- Empty ---,--- Leer ---
+Press: ,Press: ,Drücke: 
+Warning: this combo is used %d times,Warning: this combo is used %d times,Warnung: diese Kombo wird %d-mal verwendet
+Space,Space,Leertaste
+Shift,Shift,Umschalt
+Ctrl,Ctrl,Strg
+Enter,Enter,Eingabe
+Escape,Escape,Esc
+Backspace,Backspace,Rücktaste
+Delete,Delete,Entf
+Insert,Insert,Einfg
+Home,Home,Pos1
+End,End,Ende
+Page Up,Page Up,Bild auf
+Page Down,Page Down,Bild ab
+Capslock,Capslock,Feststelltaste
+Arrow Up,Arrow Up,Pfeil hoch
+Arrow Down,Arrow Down,Pfeil runter
+Arrow Left,Arrow Left,Pfeil links
+Arrow Right,Arrow Right,Pfeil rechts
+Printscreen,Printscreen,Druck
+Numpad Plus,Numpad Plus,Ziffernblock Plus
+Numlock,Numlock,Num
+Left,Left,Links
+Right,Right,Rechts
+Up,Up,Hoch
+Down,Down,Runter
+Scroll,Scroll,Mausrad
+Scroll Up,Scroll Up,Mausrad hoch
+Scroll Down,Scroll Down,Mausrad runter
+Side Back,Side Back,Seitentaste hinten
+Side Forward,Side Forward,Seitentaste vorne
+Dpad Up,Dpad Up,Steuerkreuz hoch
+Dpad Down,Dpad Down,Steuerkreuz runter
+Dpad Left,Dpad Left,Steuerkreuz links
+Dpad Right,Dpad Right,Steuerkreuz rechts
+Stick L Press,Stick L Press,Linker Stick drücken
+Stick R Press,Stick R Press,Rechter Stick drücken
+L Left,L Left,L links
+L Right,L Right,L rechts
+L Up,L Up,L hoch
+L Down,L Down,L runter
+R Left,R Left,R links
+R Right,R Right,R rechts
+R Up,R Up,R hoch
+R Down,R Down,R runter
+up,up,hoch
+down,down,runter
+left,left,links
+right,right,rechts
+Combo Attack,Combo Attack,Kombo-Angriff
+Combo Magic,Combo Magic,Kombo-Magie
+Combo Block,Combo Block,Kombo-Block
+Player %d - Pause (profile: %s),Player %d - Pause (profile: %s),Spieler %d - Pause (Profil: %s)
+Only P%d's %s can use this menu. Hold ui_cancel to stop rebinding.,Only P%d's %s can use this menu. Hold ui_cancel to stop rebinding.,"Nur P%d mit %s kann dieses Menü bedienen. ui_cancel halten, um das Neubelegen abzubrechen."
+keyboard,keyboard,Tastatur
+controller,controller,Controller
+Move: [input=up] [input=left] [input=down] [input=right],Move: [input=up] [input=left] [input=down] [input=right],Bewegen: [input=up] [input=left] [input=down] [input=right]
+Invert up/down,Invert up/down,Hoch/runter umkehren
+Export bindings,Export bindings,Belegung exportieren
+Import bindings,Import bindings,Belegung importieren
+Exported to %s,Exported to %s,Exportiert nach %s
+Export failed: %s,Export failed: %s,Export fehlgeschlagen: %s
+Imported from %s,Imported from %s,Importiert aus %s
+Import failed: %s,Import failed: %s,Import fehlgeschlagen: %s
+Language: %s,Language: %s,Sprache: %s
+Leave game (P%d),Leave game (P%d),Spiel verlassen (P%d)
+Quit game (admin),Quit game (admin),Spiel beenden (Admin)
+Back (Escape / Start),Back (Escape / Start),Zurück (Escape / Start)
+Icons in text (InputRichTextLabel),Icons in text (InputRichTextLabel),Icons im Text (InputRichTextLabel)
+Default style: press [input=ui_accept] to confirm and [input=ui_cancel] to go back.,Default style: press [input=ui_accept] to confirm and [input=ui_cancel] to go back.,Standard-Stil: Drücke [input=ui_accept] zum Bestätigen und [input=ui_cancel] für zurück.
+Hold [input=ui_accept] or [input=ui_cancel]: the icon switches style while pressed.,Hold [input=ui_accept] or [input=ui_cancel]: the icon switches style while pressed.,Halte [input=ui_accept] oder [input=ui_cancel]: Das Icon wechselt beim Drücken den Stil.
+Move with [input=up] [input=left] [input=down] [input=right].,Move with [input=up] [input=left] [input=down] [input=right].,Bewege dich mit [input=up] [input=left] [input=down] [input=right].
+Combo attack: [input=up] [input=up] [input=down],Combo attack: [input=up] [input=up] [input=down],Kombo-Angriff: [input=up] [input=up] [input=down]
+Outline style: [input=ui_accept style=1],Outline style: [input=ui_accept style=1],Outline-Stil: [input=ui_accept style=1]
+As text: [input=ui_accept text],As text: [input=ui_accept text],Als Text: [input=ui_accept text]
+Second binding of accept: [input=ui_accept index=2],Second binding of accept: [input=ui_accept index=2],Zweite Belegung von Bestätigen: [input=ui_accept index=2]
+Reset all bindings,Reset all bindings,Alle Belegungen zurücksetzen
+Movement,Movement,Bewegung
+Combos,Combos,Kombos
+Options,Options,Optionen
+Controller disconnected - reconnect it to continue.,Controller disconnected - reconnect it to continue.,Controller getrennt - zum Weiterspielen wieder verbinden.

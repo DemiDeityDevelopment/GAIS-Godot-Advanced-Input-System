@@ -1,0 +1,70 @@
+[gd_resource type="Resource" script_class="GaisControllerIconTheme" format=3 uid="uid://dckvixbv8rwtw"]
+
+[ext_resource type="Script" uid="uid://dh5h6cx0x5gne" path="res://addons/gais_godot_advanced_input_system/data/controller_icon_theme.gd" id="1_fum1m"]
+
+[resource]
+script = ExtResource("1_fum1m")
+button_prefix = ""
+buttons = Dictionary[int, String]({
+0: "playstation_button_cross",
+1: "playstation_button_circle",
+2: "playstation_button_square",
+3: "playstation_button_triangle",
+4: "playstation5_button_create",
+5: "",
+6: "playstation5_button_options",
+7: "playstation_stick_l_press",
+8: "playstation_stick_r_press",
+9: "playstation_trigger_l1",
+10: "playstation_trigger_r1",
+11: "playstation_dpad_up",
+12: "playstation_dpad_down",
+13: "playstation_dpad_left",
+14: "playstation_dpad_right",
+15: "playstation5_button_mute",
+20: "playstation5_touchpad"
+})
+button_styles = Dictionary[int, Array]({
+0: Array[int]([0, 1, -1]),
+1: Array[int]([0, 1, -1]),
+2: Array[int]([0, 1, -1]),
+3: Array[int]([0, 1, -1]),
+4: Array[int]([0, 1, 2]),
+5: Array[int]([]),
+6: Array[int]([0, 1, 2]),
+7: Array[int]([0, -1, -1]),
+8: Array[int]([0, -1, -1]),
+9: Array[int]([0, 1, 2]),
+10: Array[int]([0, 1, 2]),
+11: Array[int]([0, 1, -1]),
+12: Array[int]([0, 1, -1]),
+13: Array[int]([0, 1, -1]),
+14: Array[int]([0, 1, -1]),
+15: Array[int]([0, 1, -1]),
+20: Array[int]([0, 1, -1])
+})
+axis_prefix = "playstation_stick_"
+axes = Dictionary[int, PackedStringArray]({
+0: PackedStringArray("l_left", "l_right"),
+1: PackedStringArray("l_up", "l_down"),
+2: PackedStringArray("r_left", "r_right"),
+3: PackedStringArray("r_up", "r_down")
+})
+axis_styles = Dictionary[int, Array]({
+0: Array[int]([0, 0, -1, -1, -1, -1]),
+1: Array[int]([0, 0, -1, -1, -1, -1]),
+2: Array[int]([0, 0, -1, -1, -1, -1]),
+3: Array[int]([0, 0, -1, -1, -1, -1])
+})
+trigger_prefix = "playstation_trigger_"
+triggers = Dictionary[int, String]({
+4: "l2",
+5: "r2"
+})
+trigger_styles = Dictionary[int, Array]({
+4: Array[int]([0, 1, 2]),
+5: Array[int]([0, 1, 2])
+})
+folder_path = "res://addons/gais_godot_advanced_input_system/kenney_input-prompts_1.5/PlayStation Series/Vector"
+styles = Array[String](["", "_outline", "_alternative"])
+metadata/_custom_type_script = "uid://dh5h6cx0x5gne"

@@ -1,0 +1,100 @@
+[gd_resource type="Resource" script_class="GaisVRIconTheme" format=3]
+
+[ext_resource type="Script" path="res://addons/gais_godot_advanced_input_system/data/vr_icon_theme.gd" id="1_vr"]
+
+[resource]
+script = ExtResource("1_vr")
+left_prefix = "frame_"
+left_inputs = Dictionary[String, String]({
+"trigger": "button_l2",
+"grip": "lg",
+"ax_button": "",
+"by_button": "",
+"menu_button": "button_view",
+"system": "icon",
+"primary": "stick_l",
+"primary_click": "stick_l_press",
+"secondary": "",
+"secondary_click": "",
+"bumper": "button_l1",
+"dpad_up": "dpad_up",
+"dpad_down": "dpad_down",
+"dpad_left": "dpad_left",
+"dpad_right": "dpad_right"
+})
+left_input_styles = Dictionary[String, Array]({
+"trigger": [0, 1],
+"grip": [0, 1],
+"ax_button": [],
+"by_button": [],
+"menu_button": [0, 1],
+"system": [0, 1],
+"primary": [0, -1],
+"primary_click": [0, -1],
+"secondary": [],
+"secondary_click": [],
+"bumper": [0, 1],
+"dpad_up": [0, 1],
+"dpad_down": [0, 1],
+"dpad_left": [0, 1],
+"dpad_right": [0, 1]
+})
+left_axis_prefix = "frame_"
+left_axes = Dictionary[String, PackedStringArray]({
+"primary_x": PackedStringArray("stick_l_left", "stick_l_right"),
+"primary_y": PackedStringArray("stick_l_down", "stick_l_up"),
+"secondary_x": PackedStringArray("", ""),
+"secondary_y": PackedStringArray("", "")
+})
+left_axis_styles = Dictionary[String, Array]({
+"primary_x": [0, 0, -1, -1],
+"primary_y": [0, 0, -1, -1],
+"secondary_x": [-1, -1, -1, -1],
+"secondary_y": [-1, -1, -1, -1]
+})
+right_prefix = "frame_"
+right_inputs = Dictionary[String, String]({
+"trigger": "button_r2",
+"grip": "rg",
+"ax_button": "button_a",
+"by_button": "button_b",
+"menu_button": "button_options",
+"system": "icon",
+"primary": "stick_r",
+"primary_click": "stick_r_press",
+"secondary": "",
+"secondary_click": "",
+"bumper": "button_r1",
+"x_button": "button_x",
+"y_button": "button_y"
+})
+right_input_styles = Dictionary[String, Array]({
+"trigger": [0, 1],
+"grip": [0, 1],
+"ax_button": [0, 1],
+"by_button": [0, 1],
+"menu_button": [0, 1],
+"system": [0, 1],
+"primary": [0, -1],
+"primary_click": [0, -1],
+"secondary": [],
+"secondary_click": [],
+"bumper": [0, 1],
+"x_button": [0, 1],
+"y_button": [0, 1]
+})
+right_axis_prefix = "frame_"
+right_axes = Dictionary[String, PackedStringArray]({
+"primary_x": PackedStringArray("stick_r_left", "stick_r_right"),
+"primary_y": PackedStringArray("stick_r_down", "stick_r_up"),
+"secondary_x": PackedStringArray("", ""),
+"secondary_y": PackedStringArray("", "")
+})
+right_axis_styles = Dictionary[String, Array]({
+"primary_x": [0, 0, -1, -1],
+"primary_y": [0, 0, -1, -1],
+"secondary_x": [-1, -1, -1, -1],
+"secondary_y": [-1, -1, -1, -1]
+})
+folder_path = "res://addons/gais_godot_advanced_input_system/kenney_input-prompts_1.5/Steam Frame/Vector"
+unknown_icon = "controller_frame_right"

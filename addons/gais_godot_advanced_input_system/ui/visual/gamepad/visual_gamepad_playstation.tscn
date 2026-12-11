@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/gais_godot_advanced_input_system/ui/visual/gamepad/visual_gamepad.gd" id="1_gamepad"]
+
+[node name="VisualGamepadPlayStation" type="Control"]
+custom_minimum_size = Vector2(520, 370)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gamepad")
+controller_type = 6
+layout_style = 2
+show_motion = true

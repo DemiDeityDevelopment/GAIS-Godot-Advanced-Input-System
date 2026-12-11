@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://ctp724gagy8jw"
+uid="uid://cehhoa72t85sq"
 path="res://.godot/imported/kenney_input_keyboard_&_mouse.ttf-019f65910cf25436e779d1ee72d5e32f.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

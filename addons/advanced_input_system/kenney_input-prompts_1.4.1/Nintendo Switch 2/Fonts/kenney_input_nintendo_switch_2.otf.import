@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://cws6i7w8j8pb2"
+uid="uid://bqpk8crfdk51f"
 path="res://.godot/imported/kenney_input_nintendo_switch_2.otf-492efb53c204b942fb6880d8402a4c17.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

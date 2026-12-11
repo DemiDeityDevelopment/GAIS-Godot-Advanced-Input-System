@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://dw17omdg8lrv0"
+uid="uid://8ksoxltqhm8m"
 path="res://.godot/imported/kenney_input_steam_deck.ttf-379d4ba4b0662e704dca065450c9e5da.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

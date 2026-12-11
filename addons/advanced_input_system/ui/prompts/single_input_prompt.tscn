@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://do0i8iuwvrev1"]
-
-[ext_resource type="Script" uid="uid://vbe0tmwd70b1" path="res://addons/advanced_input_system/ui/prompts/single_input_prompt.gd" id="1_o0hwf"]
-
-[node name="SingleInputPrompt" type="Node" unique_id=1951071782]
-script = ExtResource("1_o0hwf")

@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/test_runner.gd" id="1_runner"]
+
+[node name="MultiplayerTestRunner" type="Node"]
+script = ExtResource("1_runner")
+suites = PackedStringArray("test_input_buffer", "test_local_players", "test_player_bindings", "test_player_focus", "test_single_input_prompt", "test_split_screen", "test_demo_mouse", "test_window_input")

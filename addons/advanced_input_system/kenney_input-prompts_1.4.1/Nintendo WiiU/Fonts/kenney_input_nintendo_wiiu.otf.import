@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://ci81opsfcqati"
+uid="uid://dm0336hvwviru"
 path="res://.godot/imported/kenney_input_nintendo_wiiu.otf-d9e68803616a5f17d5667b36f30e3074.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

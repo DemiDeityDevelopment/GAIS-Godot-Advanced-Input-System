@@ -1,0 +1,341 @@
+[gd_scene format=3 uid="uid://c2bnxf7r412k7"]
+
+[ext_resource type="Script" uid="uid://bqvqnr4kcl2ee" path="res://addons/gais_godot_advanced_input_system/demo/icon_theme_preview.gd" id="1_preview"]
+[ext_resource type="Resource" uid="uid://b8yt1rmj7ouwq" path="res://addons/gais_godot_advanced_input_system/resources/icon_themes/kenney_xbox.tres" id="2_theme"]
+[ext_resource type="Script" uid="uid://lftf4wki4cx5" path="res://addons/gais_godot_advanced_input_system/demo/icon_picker_dialog.gd" id="3_picker"]
+
+[node name="GaisIconThemePreview" type="Control" unique_id=937622302]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_preview")
+icon_theme = ExtResource("2_theme")
+
+[node name="Background" type="ColorRect" parent="." unique_id=989411890]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12, 0.12, 0.14, 1)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1336086554]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="ScrollContainer" unique_id=1022725079]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_right = 16
+
+[node name="Content" type="VBoxContainer" parent="ScrollContainer/Margin" unique_id=2027553525]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 8
+
+[node name="TopSpacer" type="Control" parent="ScrollContainer/Margin/Content" unique_id=136125391]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+
+[node name="HeaderRow" type="HBoxContainer" parent="ScrollContainer/Margin/Content" unique_id=1694557212]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="SummaryLabel" type="Label" parent="ScrollContainer/Margin/Content/HeaderRow" unique_id=1567057050]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 22
+text = "Icon Theme Editor"
+
+[node name="CloseButtonTop" type="Button" parent="ScrollContainer/Margin/Content/HeaderRow" unique_id=2124419879]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+tooltip_text = "Close the editor and discard all unsaved changes"
+text = "Close without saving"
+
+[node name="SaveButtonTop" type="Button" parent="ScrollContainer/Margin/Content/HeaderRow" unique_id=42274110]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = "Save"
+
+[node name="ThemeRow" type="HBoxContainer" parent="ScrollContainer/Margin/Content" unique_id=1345318202]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ThemeLabel" type="Label" parent="ScrollContainer/Margin/Content/ThemeRow" unique_id=79888906]
+layout_mode = 2
+text = "Theme:"
+
+[node name="ThemeOption" type="OptionButton" parent="ScrollContainer/Margin/Content/ThemeRow" unique_id=330082472]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+tooltip_text = "All icon themes in the themes folder"
+
+[node name="NewControllerButton" type="Button" parent="ScrollContainer/Margin/Content/ThemeRow" unique_id=1717629529]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Start a new controller theme with empty names"
+text = "New controller theme"
+
+[node name="NewKeyboardButton" type="Button" parent="ScrollContainer/Margin/Content/ThemeRow" unique_id=2071887764]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Start a new keyboard and mouse theme"
+text = "New keyboard theme"
+
+[node name="NewVRButton" type="Button" parent="ScrollContainer/Margin/Content/ThemeRow" unique_id=389235715]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Start a new VR theme (OpenXR action names per hand, all names empty)"
+text = "New VR theme"
+
+[node name="SaveAsButton" type="Button" parent="ScrollContainer/Margin/Content/ThemeRow" unique_id=203984625]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Save this theme under a new file name (the old file stays unchanged)"
+text = "Save as…"
+
+[node name="InfoLabel" type="Label" parent="ScrollContainer/Margin/Content" unique_id=385320868]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 0.5, 0.5, 1)
+
+[node name="SettingsRow" type="HBoxContainer" parent="ScrollContainer/Margin/Content" unique_id=2090200619]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="FolderLabel" type="Label" parent="ScrollContainer/Margin/Content/SettingsRow" unique_id=462170035]
+layout_mode = 2
+text = "Folder:"
+
+[node name="FolderEdit" type="LineEdit" parent="ScrollContainer/Margin/Content/SettingsRow" unique_id=1275240839]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "res://path/to/icons/"
+
+[node name="BrowseFolderButton" type="Button" parent="ScrollContainer/Margin/Content/SettingsRow" unique_id=587624729]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Browse for the icon folder"
+text = "…"
+
+[node name="DataTypeLabel" type="Label" parent="ScrollContainer/Margin/Content/SettingsRow" unique_id=1088828667]
+layout_mode = 2
+text = "Data type:"
+
+[node name="DataTypeOption" type="OptionButton" parent="ScrollContainer/Margin/Content/SettingsRow" unique_id=762679352]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+tooltip_text = "File type of the icons"
+
+[node name="StylesRow" type="HBoxContainer" parent="ScrollContainer/Margin/Content" unique_id=92833280]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="StylesLabel" type="Label" parent="ScrollContainer/Margin/Content/StylesRow" unique_id=147720454]
+layout_mode = 2
+text = "Styles:"
+
+[node name="StyleList" type="HBoxContainer" parent="ScrollContainer/Margin/Content/StylesRow" unique_id=908391384]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="AddStyleButton" type="Button" parent="ScrollContainer/Margin/Content/StylesRow" unique_id=875796203]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+tooltip_text = "Add style"
+text = "+"
+
+[node name="RemoveStyleButton" type="Button" parent="ScrollContainer/Margin/Content/StylesRow" unique_id=1731000749]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+tooltip_text = "Remove last style"
+text = "−"
+
+[node name="FallbackRow" type="HBoxContainer" parent="ScrollContainer/Margin/Content" unique_id=10327425]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="FallbackLabel" type="Label" parent="ScrollContainer/Margin/Content/FallbackRow" unique_id=1239934185]
+layout_mode = 2
+text = "Fallback icon:"
+
+[node name="UnknownEdit" type="LineEdit" parent="ScrollContainer/Margin/Content/FallbackRow" unique_id=1366942318]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+tooltip_text = "Icon for inputs that have no icon of their own (file name without style and extension, no prefix). Empty = show the input name as text."
+placeholder_text = "(none, show text)"
+
+[node name="BrowseUnknownButton" type="Button" parent="ScrollContainer/Margin/Content/FallbackRow" unique_id=1453001026]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Pick the fallback icon"
+text = "…"
+
+[node name="UnknownPreview" type="TextureRect" parent="ScrollContainer/Margin/Content/FallbackRow" unique_id=230698280]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ToolsRow" type="HBoxContainer" parent="ScrollContainer/Margin/Content" unique_id=1583829006]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="AnalyzeButton" type="Button" parent="ScrollContainer/Margin/Content/ToolsRow" unique_id=1875672844]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Scan the icon folder: file count, common prefixes, style candidates and files no entry uses"
+text = "Analyze folder"
+
+[node name="ApplyStylesButton" type="Button" parent="ScrollContainer/Margin/Content/ToolsRow" unique_id=603907316]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Replace the style list with the styles the analysis found"
+disabled = true
+text = "Use suggested styles"
+
+[node name="HideAnalysisButton" type="Button" parent="ScrollContainer/Margin/Content/ToolsRow" unique_id=1188623034]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "Hide analysis"
+
+[node name="AutoMapButton" type="Button" parent="ScrollContainer/Margin/Content/ToolsRow" unique_id=691819037]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Fill EMPTY entries with matching files from the folder. Never overwrites a name. Filled rows turn yellow until you check them."
+text = "Auto-map empty entries"
+
+[node name="NintendoCheck" type="CheckBox" parent="ScrollContainer/Margin/Content/ToolsRow" unique_id=1500248210]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "For Nintendo pads: the bottom button is labelled B and the left one Y, so Auto-map swaps A/B and X/Y"
+text = "Nintendo layout"
+
+[node name="DuplicatesCheck" type="CheckBox" parent="ScrollContainer/Margin/Content/ToolsRow" unique_id=1530937964]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Mark entries orange that use the same file as another entry"
+text = "Warn about duplicates"
+
+[node name="LiveTestCheck" type="CheckBox" parent="ScrollContainer/Margin/Content/ToolsRow" unique_id=396872811]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Press buttons on a controller, keyboard or mouse: the matching row gets a frame while the input is held"
+text = "Live input test"
+
+[node name="AnalysisLabel" type="Label" parent="ScrollContainer/Margin/Content" unique_id=1581228202]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(900, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.75, 0.8, 1)
+autowrap_mode = 3
+
+[node name="Sections" type="VBoxContainer" parent="ScrollContainer/Margin/Content" unique_id=359930145]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BottomRow" type="HBoxContainer" parent="ScrollContainer/Margin/Content" unique_id=1247297943]
+layout_mode = 2
+alignment = 2
+
+[node name="CloseButtonBottom" type="Button" parent="ScrollContainer/Margin/Content/BottomRow" unique_id=877401189]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+tooltip_text = "Close the editor and discard all unsaved changes"
+text = "Close without saving"
+
+[node name="SaveButtonBottom" type="Button" parent="ScrollContainer/Margin/Content/BottomRow" unique_id=492841249]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = "Save"
+
+[node name="BottomSpacer" type="Control" parent="ScrollContainer/Margin/Content" unique_id=540996484]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+
+[node name="FileDialog" type="FileDialog" parent="." unique_id=2123721062]
+unique_name_in_owner = true
+title = "Select"
+size = Vector2i(900, 600)
+
+[node name="DiscardDialog" type="ConfirmationDialog" parent="." unique_id=600689840]
+unique_name_in_owner = true
+title = "Unsaved changes"
+ok_button_text = "Discard"
+dialog_text = "This theme has unsaved changes. Discard them?"
+
+[node name="IconPicker" type="AcceptDialog" parent="." unique_id=513407891]
+unique_name_in_owner = true
+title = "Select icon"
+size = Vector2i(1000, 700)
+ok_button_text = "Cancel"
+script = ExtResource("3_picker")
+
+[node name="PickerContent" type="VBoxContainer" parent="IconPicker" unique_id=1471446550]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 992.0
+offset_bottom = 651.0
+theme_override_constants/separation = 8
+
+[node name="PickerTopRow" type="HBoxContainer" parent="IconPicker/PickerContent" unique_id=877794136]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="IconSearch" type="LineEdit" parent="IconPicker/PickerContent/PickerTopRow" unique_id=1715777205]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Search (e.g. \"button a\", \"dpad\", \"stick l\")"
+clear_button_enabled = true
+
+[node name="IconPickerBrowseButton" type="Button" parent="IconPicker/PickerContent/PickerTopRow" unique_id=417091860]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Pick a file outside the theme folder with the normal file dialog"
+text = "Other file…"
+
+[node name="IconPickerInfo" type="Label" parent="IconPicker/PickerContent" unique_id=604606984]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 0.5, 0.5, 1)
+
+[node name="PickerScroll" type="ScrollContainer" parent="IconPicker/PickerContent" unique_id=543094111]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="IconGrid" type="HFlowContainer" parent="IconPicker/PickerContent/PickerScroll" unique_id=1680666926]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6

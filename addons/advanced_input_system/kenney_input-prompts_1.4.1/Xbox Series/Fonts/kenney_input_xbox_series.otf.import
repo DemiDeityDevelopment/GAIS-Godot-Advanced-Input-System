@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://dov4e4u6c0wki"
+uid="uid://cdkikp1sr26gd"
 path="res://.godot/imported/kenney_input_xbox_series.otf-a4e962feb8686a9fb735fd1e0b01c244.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

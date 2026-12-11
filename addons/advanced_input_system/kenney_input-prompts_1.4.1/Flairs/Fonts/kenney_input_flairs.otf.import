@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://bqs8jjcp72w00"
+uid="uid://2k7ifibkpf77"
 path="res://.godot/imported/kenney_input_flairs.otf-0f94c5e54b235a2d822287b7772441c0.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

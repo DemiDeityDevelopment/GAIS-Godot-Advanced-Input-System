@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c0hop6w0wlgn2"]
+
+[ext_resource type="Script" uid="uid://b82oucb866o1c" path="res://addons/gais_godot_advanced_input_system/ui/components/combo_step_option_button.gd" id="1_xnrt5"]
+
+[node name="GaisComboStepOptionButton" type="OptionButton" unique_id=1651535794]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xnrt5")

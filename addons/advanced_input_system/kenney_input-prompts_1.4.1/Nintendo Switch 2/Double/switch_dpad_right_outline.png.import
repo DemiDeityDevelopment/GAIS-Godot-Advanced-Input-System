@@ -2,7 +2,7 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7vs7jk8tqmtx"
+uid="uid://cddwsk5t3vi7v"
 path="res://.godot/imported/switch_dpad_right_outline.png-ee3dcd4ffa711448d914bce4c10fb9a6.ctex"
 metadata={
 "vram_texture": false
@@ -17,6 +17,7 @@ dest_files=["res://.godot/imported/switch_dpad_right_outline.png-ee3dcd4ffa71144
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

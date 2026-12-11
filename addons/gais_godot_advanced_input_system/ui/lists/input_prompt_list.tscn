@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://360koqsoafki"]
+
+[ext_resource type="Script" uid="uid://6m8g2f3x1h7a" path="res://addons/gais_godot_advanced_input_system/ui/lists/input_prompt_list.gd" id="1_j8fjf"]
+
+[node name="GaisInputPromptList" type="Node" unique_id=457528107]
+script = ExtResource("1_j8fjf")
+specific_actions = null
+use_filter = null
+action_filter = null
+allow_editing_all = null
+allow_reset_all = null
+loop_focus = null

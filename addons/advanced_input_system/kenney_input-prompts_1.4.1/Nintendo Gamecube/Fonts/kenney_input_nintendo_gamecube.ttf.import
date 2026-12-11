@@ -2,7 +2,7 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://b6eabaney21d8"
+uid="uid://dkq77hqpmg4pd"
 path="res://.godot/imported/kenney_input_nintendo_gamecube.ttf-842a11f202b7e633af243d062d46bf6a.fontdata"
 
 [deps]
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

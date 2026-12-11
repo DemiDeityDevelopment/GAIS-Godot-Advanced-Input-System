@@ -1,0 +1,84 @@
+[gd_resource type="Resource" script_class="GaisVRIconTheme" format=3]
+
+[ext_resource type="Script" path="res://addons/gais_godot_advanced_input_system/data/vr_icon_theme.gd" id="1_vr"]
+
+[resource]
+script = ExtResource("1_vr")
+left_prefix = "index_"
+left_inputs = Dictionary[String, String]({
+"trigger": "lt",
+"grip": "",
+"ax_button": "button_a",
+"by_button": "button_b",
+"menu_button": "",
+"system": "button",
+"primary": "stick_l",
+"primary_click": "stick_l_press",
+"secondary": "track",
+"secondary_click": "track_press"
+})
+left_input_styles = Dictionary[String, Array]({
+"trigger": [0, 1],
+"grip": [],
+"ax_button": [0, 1],
+"by_button": [0, 1],
+"menu_button": [],
+"system": [0, 1],
+"primary": [0, -1],
+"primary_click": [0, -1],
+"secondary": [0, -1],
+"secondary_click": [0, -1]
+})
+left_axis_prefix = "index_"
+left_axes = Dictionary[String, PackedStringArray]({
+"primary_x": PackedStringArray("stick_l_left", "stick_l_right"),
+"primary_y": PackedStringArray("stick_l_down", "stick_l_up"),
+"secondary_x": PackedStringArray("", ""),
+"secondary_y": PackedStringArray("track_down", "track_up")
+})
+left_axis_styles = Dictionary[String, Array]({
+"primary_x": [0, 0, -1, -1],
+"primary_y": [0, 0, -1, -1],
+"secondary_x": [-1, -1, -1, -1],
+"secondary_y": [0, 0, -1, -1]
+})
+right_prefix = "index_"
+right_inputs = Dictionary[String, String]({
+"trigger": "rt",
+"grip": "",
+"ax_button": "button_a",
+"by_button": "button_b",
+"menu_button": "",
+"system": "button",
+"primary": "stick_r",
+"primary_click": "stick_r_press",
+"secondary": "track",
+"secondary_click": "track_press"
+})
+right_input_styles = Dictionary[String, Array]({
+"trigger": [0, 1],
+"grip": [],
+"ax_button": [0, 1],
+"by_button": [0, 1],
+"menu_button": [],
+"system": [0, 1],
+"primary": [0, -1],
+"primary_click": [0, -1],
+"secondary": [0, -1],
+"secondary_click": [0, -1]
+})
+right_axis_prefix = "index_"
+right_axes = Dictionary[String, PackedStringArray]({
+"primary_x": PackedStringArray("stick_r_left", "stick_r_right"),
+"primary_y": PackedStringArray("stick_r_down", "stick_r_up"),
+"secondary_x": PackedStringArray("", ""),
+"secondary_y": PackedStringArray("track_down", "track_up")
+})
+right_axis_styles = Dictionary[String, Array]({
+"primary_x": [0, 0, -1, -1],
+"primary_y": [0, 0, -1, -1],
+"secondary_x": [-1, -1, -1, -1],
+"secondary_y": [0, 0, -1, -1]
+})
+folder_path = "res://addons/gais_godot_advanced_input_system/kenney_input-prompts_1.5/Valve Index/Vector"
+unknown_icon = "controller_index_right"

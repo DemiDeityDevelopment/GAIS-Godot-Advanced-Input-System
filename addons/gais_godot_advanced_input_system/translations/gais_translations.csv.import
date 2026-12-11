@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bkjrhmvg4obnm"
+
+[deps]
+
+files=["res://addons/gais_godot_advanced_input_system/translations/gais_translations.en.translation", "res://addons/gais_godot_advanced_input_system/translations/gais_translations.de.translation"]
+
+source_file="res://addons/gais_godot_advanced_input_system/translations/gais_translations.csv"
+dest_files=["res://addons/gais_godot_advanced_input_system/translations/gais_translations.en.translation", "res://addons/gais_godot_advanced_input_system/translations/gais_translations.de.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
